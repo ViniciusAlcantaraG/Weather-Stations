@@ -3,4 +3,3 @@ pandas
 xarray
 matplotlib
 scikit-learn
-ipykernel
